@@ -182,3 +182,12 @@ The recorded Solana [devnet cover program](chain/devnet.json) stores policy term
 **Trade · Pay & Send · Agents · Liquify.** Liquify is a first-class international liquidity, stablecoin and spending-rail discovery surface, accessible at `/liquify` after merge/deployment. It organizes researched market groups (US, Mexico/LATAM, Brazil, South Korea, Nigeria, Vietnam, Philippines, Hong Kong, UAE, Singapore and Türkiye), verified code-present rail references, and unconnected regional fiat partner candidates. **A listed region or provider is not a live fiat withdrawal, card network, brokerage service or guaranteed executable quote.**
 
 The product links to the existing on-chain route and payment screens; it does not issue cards or execute regional payouts automatically. Source of truth: [Liquify global operating notes](docs/LIQUIFY_GLOBAL.md), `src/lib/liquify-global.mjs`. Run `node --test scripts/liquify-global.test.mjs` before review. Wallet execution and settlement remain separately authorized. This feature is not live until the GitHub PR is merged and deployed.
+
+## Senda ecosystem
+
+This repository is part of the Senda ecosystem on Solana mainnet-beta. The full map of every Senda repository, how they connect, the shared addresses, and the agent endpoints is in [ECOSYSTEM.md](./ECOSYSTEM.md), with a machine-readable copy in [senda.ecosystem.json](./senda.ecosystem.json).
+
+- Live app: [senda.pocketnova.app](https://senda.pocketnova.app) · [senda-ai.xyz](https://senda-ai.xyz) · [senda-ai.trade](https://senda-ai.trade)
+- Senda Agents (new Vercel build): [senda-next.vercel.app/agents](https://senda-next.vercel.app/agents)
+- Repositories: [Senda](https://github.com/ItsNotAILABS/Senda) · [Agent Kit](https://github.com/ItsNotAILABS/senda-agent-kit) · [Agent Payments](https://github.com/ItsNotAILABS/senda-agent-payments) · [Senda Wallet](https://github.com/ItsNotAILABS/senda-wallet) · [Launchpad](https://github.com/ItsNotAILABS/senda-launchpad) · [Senda V2](https://github.com/FreddyCreates/senda-v2) · [AIFX API](https://github.com/FreddyCreates/aifx-senda-api) · [Agent Payments launch page](https://github.com/FreddyCreates/senda-agent-payments) · [Senda-AgentKit](https://github.com/FreddyCreates/Senda-AgentKit) · [sendapay](https://github.com/FreddyCreates/sendapay) · [Senda Liquify](https://github.com/FreddyCreates/Senda-Liquify-)
+- X: [@senda_ai](https://x.com/senda_ai) · [@ItsnotAILabs](https://x.com/ItsnotAILabs)
